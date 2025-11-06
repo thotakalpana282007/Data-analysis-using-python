@@ -1,0 +1,13 @@
+b=0b11+5j
+print(b)
+c=1+2j
+print(c)
+d=0o11+10j
+print(d)
+print(3+5j)
+print(5+0.1j)
+print(10.5+4.7j)
+a=0xFace+11.7j
+print(a)
+print(a.real)
+print(a.imag)
